@@ -1,2 +1,3 @@
-# fast-travel-planner-58iv
-Automated issue comment bot repository
+# Fast Travel Planner 58Iv
+
+Automated issue comment bot repository.
